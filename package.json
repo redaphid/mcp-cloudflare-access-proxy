@@ -14,7 +14,7 @@
 	"dependencies": {
 		"@cloudflare/workers-oauth-provider": "^0.0.11",
 		"hono": "^4.9.9",
-		"jose": "^6.0.11"
+		"oauth4webapi": "^3.2.0"
 	},
 	"devDependencies": {
 		"@types/node": "^24.5.2",

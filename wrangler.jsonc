@@ -3,6 +3,8 @@
 	"name": "mcp-cloudflare-access-oauth-proxy",
 	"main": "src/index.ts",
 	"compatibility_date": "2025-12-30",
+	// Prevent 522 when fetching to external URLs that happen to contain our domain in params
+	"compatibility_flags": ["global_fetch_strictly_public"],
 	// KV namespace for OAuth client registration storage
 	"kv_namespaces": [
 		{
