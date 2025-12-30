@@ -45,6 +45,12 @@ export class DispatchHandler extends WorkerEntrypoint<Env, UserProps> {
     }
 
     const service = pathParts[0]
+
+    // Validate service name to prevent URL injection
+    if (!/^[a-zA-Z0-9-]+$/.test(service)) {
+      return new Response("Bad Request: Invalid service name", { status: 400 })
+    }
+
     const targetPath = `/${pathParts.slice(1).join("/")}`
 
     // Add CF Access service token for downstream services
