@@ -1,0 +1,8 @@
+# Cloudflare Access configuration
+# Copy this to .dev.vars and fill in your values
+
+# Your Cloudflare Access team domain (e.g., https://myteam.cloudflareaccess.com)
+CF_ACCESS_TEAM_DOMAIN=https://YOUR_TEAM.cloudflareaccess.com
+
+# Application Audience (AUD) tag from Access > Applications > Your App > Application Audience (AUD) Tag
+CF_ACCESS_AUD=YOUR_APPLICATION_AUD_TAG
